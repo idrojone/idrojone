@@ -22,6 +22,7 @@
 
 - **1º Ingeniería Informática** — Universitat Politècnica de València (UPV) · Valencia · 2026/2027 · 🟢 En curso
 - **Técnico Superior en Desarrollo de Aplicaciones Web (DAW)** — Graduado
+- **Sistemas Microinformáticos en Red (SMR)** — Graduado
 
 ## 🌍 Experiencia internacional
 
