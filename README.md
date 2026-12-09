@@ -11,10 +11,16 @@
 </p>
 
 <p align="left">
-  Estudiante de <b>1º de Ingeniería Informática</b> en la <b>UPV</b> (curso 2026/2027) y <b>graduado en Desarrollo de Aplicaciones Web (DAW)</b>. Combino mi formación con <b>prácticas nacionales e internacionales en España y Malta</b>, trabajando en el diseño de interfaces, la optimización de aplicaciones y el desarrollo de módulos personalizados.
+  Construyo software entendiendo qué pasa por debajo del capó. Tras graduarme en <b>SMR</b> y <b>Desarrollo de Aplicaciones Web (DAW)</b>, curso <b>1º de Ingeniería Informática en la UPV</b> (2026/2027), uniendo la experiencia práctica en sistemas y desarrollo full-stack con la base de arquitectura de computadores, algoritmia y programación a bajo nivel.
 </p>
 
-<p align="left">Me considero una persona <b>responsable, resolutiva, curiosa</b> y con gran facilidad para adaptarme a nuevos retos.</p>
+<p align="left">
+  He realizado <b>prácticas profesionales en España y Malta</b> trabajando en el desarrollo de módulos a medida, diseño de interfaces y optimización de aplicaciones. Disfruto tanto diseñando arquitecturas limpias y microservicios (<b>Java/Spring, React, TypeScript</b>) como cacharreando con <b>Linux, redes o ensamblador RISC-V</b>.
+</p>
+
+<p align="left">
+  Fuera del editor: salgo a correr por Valencia con una carrera en mente, juego rápidas de ajedrez y siempre encuentro una excusa para darle una segunda vida como servidor a cualquier dispositivo viejo.
+</p>
 
 ---
 
